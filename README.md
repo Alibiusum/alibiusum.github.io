@@ -11,8 +11,6 @@ A responsive English portfolio based on Alibi Rinatuly’s CV. Built with plain 
 - `site.js`: Print / Save as PDF button.
 - `favicon.svg`: site icon.
 
-Predicted awards and AP scores must remain explicitly marked until confirmed.
-
 ## Preview
 
 Run `python3 -m http.server 8765` in this folder and open http://localhost:8765.
